@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Profile Kelas X TKJ SMKN 2 Marabahan</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar / Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="Logo SMKN 2 Marabahan" class="logo-img">
+                <span>X TKJ</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#siswa">Siswa</a></li>
+                    <li><a href="#jadwal">Jadwal</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero fade-in">
+        <div class="hero-content">
+            <h1>Web Profile Kelas X TKJ<br><span>SMKN 2 Marabahan</span></h1>
+            <p class="tagline">“Building Skills, Engineering the Future”</p>
+            <p class="sub-headline">Kami adalah generasi muda yang siap menghadapi era digital dengan keahlian Teknik Komputer dan Jaringan.</p>
+            <a href="#siswa" class="btn-cta">Lihat Daftar Siswa</a>
+        </div>
+    </section>
+
+    <!-- Profil Kelas -->
+    <section id="profil" class="profil-section fade-in">
+        <div class="container">
+            <h2>Profil Kelas</h2>
+            <div class="profil-grid">
+                <div class="wali-kelas card">
+                    <img src="https://images.unsplash.com/photo-1544717302-de2939b7ef71?q=80&w=400&auto=format&fit=crop" alt="Foto Wali Kelas" class="foto-wali">
+                    <h3>Bpk. Budi Santoso, S.Kom</h3>
+                    <p>Wali Kelas X TKJ</p>
+                </div>
+                <div class="visi-misi card">
+                    <h3>Visi & Misi</h3>
+                    <div class="visi">
+                        <strong>Visi:</strong>
+                        <p>Menjadi kelas unggulan yang berprestasi dalam bidang teknologi jaringan dan berbudi pekerti luhur.</p>
+                    </div>
+                    <div class="misi">
+                        <strong>Misi:</strong>
+                        <ul>
+                            <li>Meningkatkan keterampilan praktik merakit dan konfigurasi jaringan.</li>
+                            <li>Membangun solidaritas dan kerja sama tim antar siswa.</li>
+                            <li>Menumbuhkan kedisiplinan dan tanggung jawab.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Siswa -->
+    <section id="siswa" class="siswa-section fade-in">
+        <div class="container">
+            <h2>Daftar Siswa</h2>
+            <p class="section-desc">Anggota keluarga besar X TKJ tahun ajaran ini.</p>
+            
+            <!-- Tempat kartu siswa akan di-render dari app.js -->
+            <div id="siswa-container" class="siswa-grid">
+                <!-- Data loading placeholder -->
+                <div class="loading">Memuat data siswa...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Placeholder -->
+    <section id="jadwal" class="jadwal-section fade-in">
+        <div class="container card">
+            <h2>Jadwal Pelajaran</h2>
+            <p>Jadwal pelajaran akan segera ditambahkan di sini.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Placeholder -->
+    <section id="gallery" class="gallery-section fade-in">
+        <div class="container">
+            <h2>Gallery Kegiatan</h2>
+            <p style="text-align:center;">Foto-foto kegiatan kelas akan ditampilkan di sini.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kelas X TKJ SMKN 2 Marabahan. All rights reserved.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
